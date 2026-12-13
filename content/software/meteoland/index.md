@@ -11,8 +11,8 @@ tags:
 - data
 draft: false
 featured: false
-date: '2026-09-03'
-lastmod: '2026-09-03'
+date: '2026-12-13'
+lastmod: '2026-12-13'
 summary: Functions to estimate weather variables at any position of a landscape
 model_repository: ''
 data_repository: ''
