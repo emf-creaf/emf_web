@@ -11,8 +11,8 @@ tags:
 - statistics
 draft: false
 featured: false
-date: '2026-09-03'
-lastmod: '2026-09-03'
+date: '2026-12-18'
+lastmod: '2026-12-18'
 summary: Assists in the analysis of temporal changes (i.e. dynamics) of ecological
   entities, defined as trajectories on a chosen multivariate space, by providing a
   set of trajectory metrics and visual representations.
@@ -49,6 +49,9 @@ ETA is related to the following publications:
 
 - Interpretation of trajectory **relative movements** (Djeghri et
   al. 2026b).
+
+- Framework extending ETA for the analysis of **trajectory telemetry
+  data** (Sturbois et al. 2026).
 
 - Application to a multivariate space defined by **stable isotope** data
   (Sturbois et al. 2021b).
@@ -185,3 +188,11 @@ variables.
   report the quality of ecosystems and their dynamics with respect to
   reference conditions. Ecosphere 14, e4726
   (<https://doi.org/10.1002/ecs2.4726>).
+
+- Sturbois, A., De Cáceres, M., Coulomb, Y., Deschamps, J., Delacroix,
+  R., de Grissac, S., Donnez, M., Fournier-Sowinski, J., Joyeux, E.,
+  Jiguet, F., Jomat, L., Nardou, N., Rey, F., Rousseau, P.,
+  Bijleveld, A. I., and Bocher, P. (2026). Advancing animal movement
+  analysis through a Two-Level Trajectory Analysis of Telemetry data
+  (2TAT) framework. Movement Ecology
+  (<https://doi.org/10.1186/s40462-026-00736-9>).
