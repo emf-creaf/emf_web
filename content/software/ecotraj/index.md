@@ -11,8 +11,8 @@ tags:
 - statistics
 draft: false
 featured: false
-date: '2026-12-18'
-lastmod: '2026-12-18'
+date: '2026-12-19'
+lastmod: '2026-12-19'
 summary: Assists in the analysis of temporal changes (i.e. dynamics) of ecological
   entities, defined as trajectories on a chosen multivariate space, by providing a
   set of trajectory metrics and visual representations.
@@ -104,6 +104,8 @@ framework:
 | `trajectoryAngles2D()`          | Calculates the angle between consecutive pairs of directed segments or between segments of ordered triplets of points from 2D coordinates.                                                        |
 | `trajectoryConvergence()`       | Performs the Mann-Kendall trend test on (1) the distances between trajectories; (2) the distance between points of one trajectory to the other; or (3) the variance of states among trajectories. |
 | `trajectoryCorrespondence()`    | Performs a permutation test of pairwise dynamic correspondence between trajectories sensitive to trajectory shape and movement direction.                                                         |
+| `trajectoryCorrelation()`       | Mantel correlation between the state distance matrices of two trajectory objects.                                                                                                                 |
+| `trajectoryWindowCorrelation()` | Mantel correlation between the state distance matrices of two trajectory objects, calculated on moving windows.                                                                                   |
 | `trajectoryRMA()`               | Tests and qualifies the relative movements of ecological trajectories.                                                                                                                            |
 | `trajectoryInternalVariation()` | Assesses the internal variability within each trajectory.                                                                                                                                         |
 | `trajectoryDistances()`         | Estimates distances between pairs of ecosystem trajectories.                                                                                                                                      |
