@@ -11,8 +11,8 @@ tags:
 - statistics
 draft: false
 featured: false
-date: '2026-12-19'
-lastmod: '2026-12-19'
+date: '2026-12-20'
+lastmod: '2026-12-20'
 summary: Assists in the analysis of temporal changes (i.e. dynamics) of ecological
   entities, defined as trajectories on a chosen multivariate space, by providing a
   set of trajectory metrics and visual representations.
@@ -80,6 +80,10 @@ remotes::install_github("emf-creaf/ecotraj")
 - Several articles explaining the different metrics of the framework and
   how to conduct them using package functions can be found
   [here](https://emf-creaf.github.io/ecotraj/articles/).
+
+- A complete reference of the theory, metrics and applications of ETA
+  can be found in [ecotraj reference
+  book](https://emf-creaf.github.io/ecotrajbook/index.html).
 
 - Presentation slides of a course on ecological trajectory analysis can
   be found [here](https://emf.creaf.cat/training/ecotraj_course/).
