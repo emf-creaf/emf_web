@@ -11,8 +11,8 @@ tags:
 - statistics
 draft: false
 featured: false
-date: '2026-12-20'
-lastmod: '2026-12-20'
+date: '2026-12-22'
+lastmod: '2026-12-22'
 summary: Assists in the analysis of temporal changes (i.e. dynamics) of ecological
   entities, defined as trajectories on a chosen multivariate space, by providing a
   set of trajectory metrics and visual representations.
@@ -95,34 +95,35 @@ framework:
 
 **Functions for Ecological Trajectory Analysis (ETA)**
 
-| Name                            | Short description                                                                                                                                                                                 |
-|---------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `defineTrajectories()`          | Defines trajectory objects to be analyzed.                                                                                                                                                        |
-| `subsetTrajectories()`          | Subsets trajectories corresponding to selected set of sites or surveys from a dataset containing multiple trajectories.                                                                           |
-| `trajectoryLengths()`           | Calculates lengths of directed segments and total path length of trajectories.                                                                                                                    |
-| `trajectoryLengths2D()`         | Calculates lengths of directed segments and total path lengths of trajectories from 2D coordinates given as input.                                                                                |
-| `trajectorySpeeds()`            | Calculates speeds of directed segments and total path speed of trajectories.                                                                                                                      |
-| `trajectorySpeeds2D()`          | Calculates speeds of directed segments and total path speed of trajectories from 2D coordinates given as input.                                                                                   |
-| `trajectoryAngles()`            | Calculates the angle between consecutive pairs of directed segments or between segments of ordered triplets of points.                                                                            |
-| `trajectoryDirectionality()`    | Assesses the level directionality of each trajectory.                                                                                                                                             |
-| `trajectoryAngles2D()`          | Calculates the angle between consecutive pairs of directed segments or between segments of ordered triplets of points from 2D coordinates.                                                        |
-| `trajectoryConvergence()`       | Performs the Mann-Kendall trend test on (1) the distances between trajectories; (2) the distance between points of one trajectory to the other; or (3) the variance of states among trajectories. |
-| `trajectoryCorrespondence()`    | Performs a permutation test of pairwise dynamic correspondence between trajectories sensitive to trajectory shape and movement direction.                                                         |
-| `trajectoryCorrelation()`       | Mantel correlation between the state distance matrices of two trajectory objects.                                                                                                                 |
-| `trajectoryWindowCorrelation()` | Mantel correlation between the state distance matrices of two trajectory objects, calculated on moving windows.                                                                                   |
-| `trajectoryRMA()`               | Tests and qualifies the relative movements of ecological trajectories.                                                                                                                            |
-| `trajectoryInternalVariation()` | Assesses the internal variability within each trajectory.                                                                                                                                         |
-| `trajectoryDistances()`         | Estimates distances between pairs of ecosystem trajectories.                                                                                                                                      |
-| `trajectoryShifts()`            | Calculates trajectory shifts (i.e. advances and delays) between trajectories assumed to follow a similar path but with different speeds or time lags.                                             |
-| `trajectoryPlot()`              | Draws trajectories in a 2D-plot corresponding to the input coordinates.                                                                                                                           |
-| `trajectoryPCoA()`              | Performs principal coordinates analysis and draws trajectories in the ordination scatterplot.                                                                                                     |
-| `trajectoryMetrics()`           | Calculates several (whole path) metrics on trajectories.                                                                                                                                          |
-| `trajectoryWindowMetrics()`     | Calculates several metrics on subtrajectories defined using moving windows.                                                                                                                       |
-| `dynamicVariation()`            | Assesses the amount of dynamic variation observed across trajectories and the relative contribution of each of them.                                                                              |
-| `interpolateTrajectories()`     | Relocates trajectory ecological states to those corresponding to input times, via linear interpolation.                                                                                           |
-| `smoothTrajectories()`          | Performs multivariate smoothing on trajectory data using a Gaussian kernel.                                                                                                                       |
-| `centerTrajectories()`          | Shifts all trajectories to the center of the multivariate space and returns a modified distance matrix.                                                                                           |
-| `averageTrajectories()`         | Creates an “average” trajectory where the position of each observation is the average of the position of the corresponding observations of the input trajectories.                                |
+| Name                              | Short description                                                                                                                                                                                 |
+|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `defineTrajectories()`            | Defines trajectory objects to be analyzed.                                                                                                                                                        |
+| `subsetTrajectories()`            | Subsets trajectories corresponding to selected set of sites or surveys from a dataset containing multiple trajectories.                                                                           |
+| `trajectoryLengths()`             | Calculates lengths of directed segments and total path length of trajectories.                                                                                                                    |
+| `trajectoryLengths2D()`           | Calculates lengths of directed segments and total path lengths of trajectories from 2D coordinates given as input.                                                                                |
+| `trajectorySpeeds()`              | Calculates speeds of directed segments and total path speed of trajectories.                                                                                                                      |
+| `trajectorySpeeds2D()`            | Calculates speeds of directed segments and total path speed of trajectories from 2D coordinates given as input.                                                                                   |
+| `trajectoryAngles()`              | Calculates the angle between consecutive pairs of directed segments or between segments of ordered triplets of points.                                                                            |
+| `trajectoryDirectionality()`      | Assesses the level directionality of each trajectory.                                                                                                                                             |
+| `trajectoryAngles2D()`            | Calculates the angle between consecutive pairs of directed segments or between segments of ordered triplets of points from 2D coordinates.                                                        |
+| `trajectoryConvergence()`         | Performs the Mann-Kendall trend test on (1) the distances between trajectories; (2) the distance between points of one trajectory to the other; or (3) the variance of states among trajectories. |
+| `trajectoryCorrespondence()`      | Performs a permutation test of pairwise dynamic correspondence between trajectories sensitive to trajectory shape and movement direction.                                                         |
+| `trajectoryCorrelation()`         | Mantel correlation between the state distance matrices of two trajectory objects.                                                                                                                 |
+| `trajectoryWindowCorrelation()`   | Mantel correlation between the state distance matrices of two trajectory objects, calculated on moving windows.                                                                                   |
+| `trajectoryRMA()`                 | Tests and qualifies the relative movements of ecological trajectories.                                                                                                                            |
+| `trajectoryReferenceComparison()` | Calculates distances and fuzzy memberships of trajectory states to reference points.                                                                                                              |
+| `trajectoryInternalVariation()`   | Assesses the internal variability within each trajectory.                                                                                                                                         |
+| `trajectoryDistances()`           | Estimates distances between pairs of ecosystem trajectories.                                                                                                                                      |
+| `trajectoryShifts()`              | Calculates trajectory shifts (i.e. advances and delays) between trajectories assumed to follow a similar path but with different speeds or time lags.                                             |
+| `trajectoryPlot()`                | Draws trajectories in a 2D-plot corresponding to the input coordinates.                                                                                                                           |
+| `trajectoryPCoA()`                | Performs principal coordinates analysis and draws trajectories in the ordination scatterplot.                                                                                                     |
+| `trajectoryMetrics()`             | Calculates several (whole path) metrics on trajectories.                                                                                                                                          |
+| `trajectoryWindowMetrics()`       | Calculates several metrics on subtrajectories defined using moving windows.                                                                                                                       |
+| `dynamicVariation()`              | Assesses the amount of dynamic variation observed across trajectories and the relative contribution of each of them.                                                                              |
+| `interpolateTrajectories()`       | Relocates trajectory ecological states to those corresponding to input times, via linear interpolation.                                                                                           |
+| `smoothTrajectories()`            | Performs multivariate smoothing on trajectory data using a Gaussian kernel.                                                                                                                       |
+| `centerTrajectories()`            | Shifts all trajectories to the center of the multivariate space and returns a modified distance matrix.                                                                                           |
+| `averageTrajectories()`           | Creates an “average” trajectory where the position of each observation is the average of the position of the corresponding observations of the input trajectories.                                |
 
 **Functions specific for Cyclical Ecological Trajectory Analysis
 (CETA)**
